@@ -1,24 +1,10 @@
-<a href="https://pc2468.github.io"><img src="assets/cosmic-web.jpg" alt="Toy cosmic web: bright filaments and clumps of matter around dark voids" width="100%"></a>
+<a href="https://pc2468.github.io"><img src="assets/card.svg" width="100%" alt="Terminal card with an ASCII cat in a fedora. Prathamesh Changde, MSc Astrophysics at LMU Munich, figuring out OpenGadget3, exploring N-body and large-scale structure."></a>
 
 **"The universe doesn't hand out documentation, so I write my own."**
 
-I'm an MSc student in astrophysics at LMU Munich, currently exploring options in N-body simulations and large-scale structure: how gravity turns a nearly smooth universe into a web of galaxies. Right now I am learning to use OpenGadget3 for this.
+- [Geant4](https://github.com/pc2468/Geant4): one script that installs and builds Geant4 on Linux
+- [Stellar-Spectral-Classification](https://github.com/pc2468/Stellar-Spectral-Classification): sorting SDSS stars by their spectra
+- [LaTeX](https://github.com/pc2468/LaTeX): figures I drew in TikZ
+- [Photography](https://github.com/pc2468/Photography): photos, mostly mountains and weather
 
-### Things to look at
-
-- **[Geant4](https://github.com/pc2468/Geant4)**: one script that installs and builds the Geant4 toolkit on Linux
-- **[Stellar-Spectral-Classification](https://github.com/pc2468/Stellar-Spectral-Classification)**: sorting SDSS stars by their spectra
-
-### Tools
-
-Python, C++, LaTeX and Linux (Arch-based, btw). Learning Julia.
-
-### Off the clock
-
-[Photography](https://github.com/pc2468/Photography) and drawing physics figures in [TikZ](https://github.com/pc2468/LaTeX).
-
-### Find me
-
-[Homepage](https://pc2468.github.io) · [LinkedIn](https://www.linkedin.com/in/pc2468/) · [Instagram](https://instagram.com/pc_2468) · [X](https://x.com/rthh) · [Email](mailto:Prathamesh.Changde@campus.lmu.de)
-
-<sub>The banner is a 2D Zel'dovich-approximation toy, made by <a href="scripts/cosmic_web.py">cosmic_web.py</a> with NumPy 2.5.5 and seed 2468.</sub>
+[Homepage](https://pc2468.github.io) (it has a small N-body simulation you can break) · [LinkedIn](https://www.linkedin.com/in/pc2468/) · [Instagram](https://instagram.com/pc_2468) · [X](https://x.com/rthh) · [Email](mailto:Prathamesh.Changde@campus.lmu.de)
