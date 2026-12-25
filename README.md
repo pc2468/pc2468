@@ -19,6 +19,6 @@ Python, C++, LaTeX and Linux (Arch-based, btw). Learning Julia.
 
 ### Find me
 
-[Homepage](https://pc2468.github.io) · [LinkedIn](https://www.linkedin.com/in/prathamesh-changde-81bb30217/) · [Instagram](https://instagram.com/pc_2468) · [X](https://x.com/rthh) · [Email](mailto:changdeprathamesh@gmail.com)
+[Homepage](https://pc2468.github.io) · [LinkedIn](https://www.linkedin.com/in/pc2468/) · [Instagram](https://instagram.com/pc_2468) · [X](https://x.com/rthh) · [Email](mailto:Prathamesh.Changde@campus.lmu.de)
 
 <sub>The banner is a 2D Zel'dovich-approximation toy, made by <a href="scripts/cosmic_web.py">cosmic_web.py</a> with NumPy 2.5.5 and seed 2468.</sub>
