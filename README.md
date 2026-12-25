@@ -1,41 +1,22 @@
-<a href="https://github.com/pc2468/pc2468">
-  <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pc2468/pc2468/main/.svg">
-<img alt="GitHub Profile README" src="https://raw.githubusercontent.com/pc2468/pc2468/main/.svg">
-  </picture>
-  <p align="center">
-  <img src="https://raw.githubusercontent.com/pc2468/pc2468/main/dist/github-jet.svg" 
-    alt="GitHub Jet Heatmap"
-    width="100%"
-  />
-</p>
-</a>
+<a href="https://pc2468.github.io"><img src="assets/cosmic-web.jpg" alt="Toy cosmic web: bright filaments and clumps of matter around dark voids" width="100%"></a>
 
+**"The universe doesn't hand out documentation, so I write my own."**
 
-**"The universe doesn’t hand out documentation, so I write my own."**
+I'm an MSc student in astrophysics at LMU Munich, currently exploring options in N-body simulations and large-scale structure: how gravity turns a nearly smooth universe into a web of galaxies. Right now I am learning to use OpenGadget3 for this.
 
-I simulate what the universe does for free: **gravity, spacetime, and black holes.** Physicist focusing on Numerical Relativity and High-Performance Computing.
+### Things to look at
 
----
+- **[Geant4](https://github.com/pc2468/Geant4)**: one script that installs and builds the Geant4 toolkit on Linux
+- **[Stellar-Spectral-Classification](https://github.com/pc2468/Stellar-Spectral-Classification)**: sorting SDSS stars by their spectra
+- **[LaTeX](https://github.com/pc2468/LaTeX)**: TikZ figures for cosmology and relativity
+- **[Photography](https://github.com/pc2468/Photography)**: mountains, weather and light
 
-### Simulation Parameters
-* **Core:** `C++` • `Python` • `Arch Linux`
-* **Scientific:** `Julia` • `Fortran` • `NumPy` • `PyTorch`
-* **Tooling:** `Git` • `LaTeX` • `Bash`
+### Tools
 
----
+Python, C++, LaTeX and Linux (Arch-based, btw). Learning Julia.
 
-### Operational Logic
-The simulation terminates when the thermal gradient hits the cosmic microwave background radiation floor:
+### Find me
 
-$$I(\nu, T) = \frac{2h\nu^3}{c^2} \frac{1}{e^{\frac{h\nu}{kT}} - 1}$$
+[Homepage](https://pc2468.github.io) · [LinkedIn](https://www.linkedin.com/in/prathamesh-changde-81bb30217/) · [Instagram](https://instagram.com/pc_2468) · [X](https://x.com/rthh) · [Email](mailto:changdeprathamesh@gmail.com)
 
-```python
-while universe.is_expanding():
-    simulate(spacetime)
-    if temperature <= 2.725: # CMB limit (K)
-        break
-```
-### Connection Coordinates ($x^\mu$)
-[<img src="https://api.iconify.design/bi/linkedin.svg?color=white" height="17">](https://linkedin.com/in/pc2468) &nbsp;  &nbsp; [<img src="https://cdn.simpleicons.org/x/white" height="16">](https://x.com/rthh) &nbsp;  &nbsp; [<img src="https://cdn.simpleicons.org/instagram/white" height="16">](https://instagram.com/pc_2468) &nbsp;  &nbsp; [<img src="https://cdn.simpleicons.org/gmail/white" height="17">](mailto:changdeprathamesh@gmail.com)
-<p align="center"> <sub><i>Compiling reality from source...</i></sub> </p>
+<sub>The banner is a 2D Zel'dovich-approximation toy, made by <a href="scripts/cosmic_web.py">cosmic_web.py</a> with NumPy 2.5.5 and seed 2468.</sub>
