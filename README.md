@@ -8,12 +8,14 @@ I'm an MSc student in astrophysics at LMU Munich, currently exploring options in
 
 - **[Geant4](https://github.com/pc2468/Geant4)**: one script that installs and builds the Geant4 toolkit on Linux
 - **[Stellar-Spectral-Classification](https://github.com/pc2468/Stellar-Spectral-Classification)**: sorting SDSS stars by their spectra
-- **[LaTeX](https://github.com/pc2468/LaTeX)**: TikZ figures for cosmology and relativity
-- **[Photography](https://github.com/pc2468/Photography)**: mountains, weather and light
 
 ### Tools
 
 Python, C++, LaTeX and Linux (Arch-based, btw). Learning Julia.
+
+### Off the clock
+
+[Photography](https://github.com/pc2468/Photography) and drawing physics figures in [TikZ](https://github.com/pc2468/LaTeX).
 
 ### Find me
 
